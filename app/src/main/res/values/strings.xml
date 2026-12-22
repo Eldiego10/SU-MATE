@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Fideliza</string>
+    <string name="app_tagline">Comprá, sumá puntos y ganá premios en tus comercios favoritos</string>
+    <string name="role_client">Soy Cliente</string>
+    <string name="role_client_subtitle">Mostrá tu QR, mirá tus puntos y descubrí premios</string>
+    <string name="role_merchant">Soy Comercio</string>
+    <string name="role_merchant_subtitle">Escaneá clientes, sumá puntos y entregá premios</string>
+    <string name="role_admin">Panel Super-Admin</string>
+    <string name="config_banner_title">Conectá tu Supabase</string>
+    <string name="config_banner_body">Agregá SUPABASE_URL y SUPABASE_ANON_KEY en el panel de Secrets de AI Studio para activar la base de datos en tiempo real.</string>
+    <string name="nav_scan">Escanear</string>
+    <string name="nav_rewards">Premios</string>
+    <string name="nav_movements">Movimientos</string>
+    <string name="cd_back">Volver</string>
+    <string name="cd_qr_code">Código QR único del cliente</string>
+    <string name="cd_camera_preview">Vista previa de la cámara para escanear QR</string>
+    <string name="cd_app_logo">Logo de Fideliza</string>
+    <string name="cd_logout">Cerrar sesión</string>
+    <string name="cd_refresh">Actualizar datos</string>
+    <string name="cd_toggle_torch">Prender o apagar linterna</string>
+    <string name="cd_close">Cerrar</string>
+</resources>

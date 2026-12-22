@@ -1,0 +1,6 @@
+{
+  "name": "Fideliza",
+  "description": "App multi-comercio de fidelización de clientes con tarjeta QR, puntos, premios, escáner de cámara, comprobantes por WhatsApp y panel de administración conectado a Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
